@@ -74,24 +74,9 @@
 
         <ol class="space-y-4 mb-8">
           <li class="step flex items-start text-gray-300"><span>Open the downloaded <code class="bg-gray-800 px-1.5 py-0.5 rounded text-sm text-violet-300">.dmg</code> and drag <strong>WxGamepad Server</strong> into your <strong>Applications</strong> folder.</span></li>
-          <li class="step flex items-start text-gray-300"><span>Double-click <strong>WxGamepad Server</strong>. If macOS shows "Apple is not able to verify…", click <strong>Done</strong> (do <em>not</em> click "Move to Bin").</span></li>
-          <li class="step flex items-start text-gray-300"><span>Open the Apple menu  → <strong>System Settings</strong> → <strong>Privacy &amp; Security</strong>, and scroll down to the <strong>Security</strong> section.</span></li>
-          <li class="step flex items-start text-gray-300"><span>You'll see "<em>WxGamepad Server.app was blocked to protect your Mac</em>." Click <strong>Open Anyway</strong>, then confirm with Touch ID or your password.</span></li>
-          <li class="step flex items-start text-gray-300"><span>A final dialog appears — click <strong>Open Anyway</strong> once more. The server launches and will open normally from now on.</span></li>
+          <li class="step flex items-start text-gray-300"><span>Open <strong>WxGamepad Server</strong> from Applications. To install the controller on your phone, select <strong>Download for iPhone</strong> in the pairing panel and scan the App Store code with your iPhone camera.</span></li>
+          <li class="step flex items-start text-gray-300"><span>Return to the pairing panel. Open WxGamepad on your phone and scan the pairing code to connect. For keyboard and pointer controls, allow <strong>WxGamepad Server</strong> in <strong>System Settings → Privacy &amp; Security → Accessibility</strong>.</span></li>
         </ol>
-
-        <figure class="rounded-2xl overflow-hidden border border-gray-700/60 bg-gray-900">
-          <img src="images/macos-open-anyway.jpg" alt="macOS Privacy & Security showing 'WxGamepad Server.app was blocked' with an Open Anyway button, and the confirmation dialog with Open Anyway" class="w-full h-auto" loading="lazy" />
-          <figcaption class="text-sm text-gray-400 p-4 border-t border-gray-800">
-            👆 macOS shows <strong class="text-cyan-300">Open Anyway</strong> in <strong>two</strong> places — once in <strong>Privacy &amp; Security</strong> (the button on the right), and again in the confirmation dialog (center). Click <strong>Open Anyway</strong> in both.
-          </figcaption>
-        </figure>
-
-        <div class="bg-gray-800/60 border border-gray-700 rounded-xl p-5 mt-6">
-          <p class="text-gray-300 text-sm mb-2"><strong>Prefer the Terminal?</strong> This clears the quarantine flag so the app opens directly:</p>
-          <pre class="bg-black/60 rounded-lg p-3 text-sm text-cyan-200 overflow-x-auto"><code>xattr -dr com.apple.quarantine "/Applications/WxGamepad Server.app"</code></pre>
-          <p class="text-gray-500 text-xs mt-2">Then double-click the app as usual.</p>
-        </div>
       </section>
 
       <!-- Windows -->
