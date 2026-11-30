@@ -16,3 +16,8 @@
   for = "/*.html"
   [headers.values]
     Cache-Control = "no-cache"
+
+[[redirects]]
+  from = "/download/mac"
+  to = "https://github.com/Xemb0/wxgamepad-server-releases/releases/latest/download/WxGamepad-Server-macos.dmg"
+  status = 302

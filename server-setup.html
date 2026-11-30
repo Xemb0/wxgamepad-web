@@ -61,7 +61,7 @@
         <h2 class="text-2xl font-bold text-cyan-400 mb-4">1. Download the server</h2>
         <div class="grid grid-cols-3 gap-3 max-w-lg">
           <a href="https://github.com/Xemb0/wxgamepad-server-releases/releases/latest/download/WxGamepad-Server-windows.exe" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors text-sm font-semibold">🪟<span>Windows</span></a>
-          <a href="https://github.com/Xemb0/wxgamepad-server-releases/releases/latest/download/WxGamepad-Server-macos.dmg" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors text-sm font-semibold"><span>macOS</span></a>
+          <a href="/download/mac" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors text-sm font-semibold"><span>macOS (.dmg)</span></a>
           <a href="https://github.com/Xemb0/wxgamepad-server-releases/releases/latest/download/WxGamepad-Server-linux.zip" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors text-sm font-semibold">🐧<span>Linux</span></a>
         </div>
         <p class="text-xs text-gray-500 mt-3">Grab the latest build from the releases page, then follow the steps for your OS.</p>
@@ -70,11 +70,11 @@
       <!-- macOS -->
       <section id="macos" class="mb-14">
         <h2 class="text-2xl font-bold mb-4"> <span class="gradient-text">macOS</span></h2>
-        <p class="text-gray-300 mb-4">On macOS, the server opens after you allow it once in <strong>System Settings → Privacy &amp; Security</strong>.</p>
+        <p class="text-gray-300 mb-4"><a href="/download/mac" class="text-cyan-400 underline">Download WxGamepad Server for Mac (.dmg)</a>. If it’s already installed, open it from Applications and <a href="#connect" class="text-cyan-400 underline">connect your phone</a>.</p>
 
         <ol class="space-y-4 mb-8">
           <li class="step flex items-start text-gray-300"><span>Open the downloaded <code class="bg-gray-800 px-1.5 py-0.5 rounded text-sm text-violet-300">.dmg</code> and drag <strong>WxGamepad Server</strong> into your <strong>Applications</strong> folder.</span></li>
-          <li class="step flex items-start text-gray-300"><span>Double-click <strong>WxGamepad Server</strong>. You'll see "Apple is not able to verify…". Click <strong>Done</strong> (do <em>not</em> click "Move to Bin").</span></li>
+          <li class="step flex items-start text-gray-300"><span>Double-click <strong>WxGamepad Server</strong>. If macOS shows "Apple is not able to verify…", click <strong>Done</strong> (do <em>not</em> click "Move to Bin").</span></li>
           <li class="step flex items-start text-gray-300"><span>Open the Apple menu  → <strong>System Settings</strong> → <strong>Privacy &amp; Security</strong>, and scroll down to the <strong>Security</strong> section.</span></li>
           <li class="step flex items-start text-gray-300"><span>You'll see "<em>WxGamepad Server.app was blocked to protect your Mac</em>." Click <strong>Open Anyway</strong>, then confirm with Touch ID or your password.</span></li>
           <li class="step flex items-start text-gray-300"><span>A final dialog appears — click <strong>Open Anyway</strong> once more. The server launches and will open normally from now on.</span></li>
@@ -120,12 +120,12 @@
       </section>
 
       <!-- Connect -->
-      <section class="mb-10">
+      <section id="connect" class="mb-10">
         <h2 class="text-2xl font-bold text-cyan-400 mb-4">2. Connect your phone</h2>
         <ol class="space-y-4">
           <li class="step flex items-start text-gray-300"><span>Make sure your phone and computer are on the <strong>same Wi-Fi network</strong>.</span></li>
-          <li class="step flex items-start text-gray-300"><span>The running server displays a <strong>QR code</strong> (and an IP address).</span></li>
-          <li class="step flex items-start text-gray-300"><span>Open <strong>WxGamepad</strong> on your phone, tap connect, and <strong>scan the QR code</strong>. You're now a controller. 🎮</span></li>
+          <li class="step flex items-start text-gray-300"><span>Leave the server window open so you can see its <strong>pairing QR code</strong>.</span></li>
+          <li class="step flex items-start text-gray-300"><span>Open the connection menu in <strong>WxGamepad</strong> on your phone and <strong>scan the QR code</strong>. If your Mac appears in the device list, you can select it and enter the pairing PIN shown on the Mac instead.</span></li>
         </ol>
         <p class="text-gray-400 text-sm mt-6">Still stuck? <a href="contact.html" class="text-cyan-400 hover:underline">Contact support</a> and we'll help you get connected.</p>
       </section>
