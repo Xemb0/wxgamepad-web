@@ -24,6 +24,12 @@
       }
       .glow-effect { box-shadow: 0 0 24px rgba(34, 211, 238, 0.28); }
       .grid-bg { background: linear-gradient(45deg, rgba(34, 211, 238, 0.10), rgba(168, 85, 247, 0.10)); }
+      .store-action { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:12px 22px; border-radius:12px; background:#b4eff4; color:#102935; font-weight:750; text-align:center; }
+      .store-action.secondary { background:#263047; color:#f1f5ff; }
+      .store-action:hover { filter:brightness(1.09); }
+      a:focus-visible, button:focus-visible { outline:3px solid #67e8f9; outline-offset:3px; }
+      @media (max-width:480px) { .store-action { flex:1 1 100%; } }
+      @media (prefers-reduced-motion:reduce) { .float-animation { animation:none; } }
     </style>
   </head>
   <body class="bg-gray-950 text-white overflow-x-hidden">
@@ -50,70 +56,15 @@
           Turn your Android or iOS phone into a low-latency wireless controller for your PC. Scan a QR code, connect over Wi-Fi, and play — no extra hardware required.
         </p>
 
-        <div class="bg-white/[0.04] backdrop-blur-xl rounded-2xl p-6 mb-8 border border-white/10 shadow-2xl">
-          <div class="flex items-center justify-between mb-5">
-            <h3 class="text-xs font-bold tracking-[0.2em] text-gray-400 uppercase">Available on</h3>
-            <span class="text-[11px] font-semibold text-green-400/90 flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span> Live
-            </span>
-          </div>
-
-          <div class="grid grid-cols-3 gap-3 mb-6">
-            <!-- Android -->
-            <div class="flex flex-col items-center gap-2 rounded-xl py-4 bg-white/[0.03] border border-white/10 hover:border-[#3DDC84]/50 transition-colors">
-              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#3DDC84"><path d="M17.523 15.341a1.001 1.001 0 1 1 0-2.002 1.001 1.001 0 0 1 0 2.002m-11.046 0a1.001 1.001 0 1 1 0-2.002 1.001 1.001 0 0 1 0 2.002m11.405-6.02 1.997-3.46a.416.416 0 0 0-.152-.567.416.416 0 0 0-.568.152l-2.022 3.503a12.331 12.331 0 0 0-5.137-1.103c-1.84 0-3.583.398-5.138 1.103L4.842 4.946a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.567l1.997 3.46C2.687 11.07.605 14.32.605 18.073h22.79c0-3.752-2.082-7.003-5.513-8.752"/></svg>
-              <div class="text-center leading-tight">
-                <div class="text-[13px] font-semibold text-white">Android</div>
-                <div class="text-[10px] text-green-400/80 font-medium">Live now</div>
-              </div>
-            </div>
-            <!-- iOS / Apple → join the TestFlight beta -->
-            <a href="#ios-beta" title="Join the iOS beta" class="flex flex-col items-center gap-2 rounded-xl py-4 bg-white/[0.03] border border-blue-400/30 hover:border-blue-400/60 hover:bg-white/[0.06] transition-colors relative overflow-hidden cursor-pointer">
-              <span class="absolute top-1.5 right-1.5 text-[8px] font-bold tracking-wider text-blue-300 bg-blue-500/20 px-1.5 py-0.5 rounded">BETA</span>
-              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
-              <div class="text-center leading-tight">
-                <div class="text-[13px] font-semibold text-white">iOS</div>
-                <div class="text-[10px] text-blue-300 font-medium">Join the beta</div>
-              </div>
-            </a>
-            <!-- Desktop server → jump to downloads -->
-            <a href="#download" title="Download the PC server" class="flex flex-col items-center gap-2 rounded-xl py-4 bg-white/[0.03] border border-white/10 hover:border-violet-400/50 hover:bg-white/[0.06] transition-colors cursor-pointer">
-              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="1.6"><rect x="2.5" y="4" width="19" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
-              <div class="text-center leading-tight">
-                <div class="text-[13px] font-semibold text-white">PC Server</div>
-                <div class="text-[10px] text-violet-300/80 font-medium">Win / Mac / Linux</div>
-              </div>
-            </a>
-          </div>
-
-          <div class="flex flex-wrap gap-2">
-            <span class="inline-flex items-center gap-1.5 text-xs text-gray-300 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5">
-              <svg class="w-3.5 h-3.5 text-cyan-300" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-              Low-latency Wi-Fi
-            </span>
-            <span class="inline-flex items-center gap-1.5 text-xs text-gray-300 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5">
-              <svg class="w-3.5 h-3.5 text-violet-300" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm13-2h3v3h-3v-3zm0 5h3v3h-3v-3z"/></svg>
-              Scan-to-connect QR
-            </span>
-            <span class="inline-flex items-center gap-1.5 text-xs text-gray-300 bg-white/[0.05] border border-white/10 rounded-full px-3 py-1.5">
-              <svg class="w-3.5 h-3.5 text-green-300" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5h-2v6l5 3 1-1.7-4-2.3V7z"/></svg>
-              Custom layouts
-            </span>
-          </div>
+        <div class="flex flex-wrap gap-3 justify-center lg:justify-start">
+          <a class="store-action" href="https://apps.apple.com/app/id6761344888">Download for iPhone</a>
+          <a class="store-action secondary" href="https://play.google.com/store/apps/details?id=com.autotech.wxgamepad">Get it on Google Play</a>
         </div>
-
-        <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
-          <!-- TODO(link): confirm Play Store listing is live -->
-          <a href="https://play.google.com/store/apps/details?id=com.autotech.wxgamepad" class="bg-gradient-to-r from-cyan-500 to-violet-600 hover:from-cyan-600 hover:to-violet-700 px-8 py-4 rounded-full font-bold text-white transform hover:scale-105 transition-all duration-300 glow-effect">
-            📱 Get it on Google Play
-          </a>
-          <a href="#download" class="bg-gray-800 hover:bg-gray-700 px-8 py-4 rounded-full font-bold text-white border border-gray-600 transform hover:scale-105 transition-all duration-300">
-            💻 Download PC Server
-          </a>
+        <div class="mt-5 flex flex-wrap gap-x-6 gap-y-3 justify-center lg:justify-start">
+          <a class="text-cyan-300 font-semibold underline underline-offset-4" href="#download">Get the desktop server</a>
+          <a class="text-gray-300 underline underline-offset-4" href="#ios-beta">Join the iOS beta</a>
         </div>
-
         <div class="mt-8 text-center lg:text-left">
-          <p class="text-gray-400 text-sm">🎮 One app. Any PC game. No controller needed.</p>
           <p class="text-gray-500 text-xs mt-3">
             By installing or signing in to WxGamepad you agree to our
             <a href="terms-of-service.html" class="text-cyan-400 hover:text-cyan-300 underline underline-offset-2">Terms of Service</a>
@@ -227,7 +178,7 @@
 
     <!-- How it works -->
     <section class="max-w-6xl mx-auto px-6 py-16">
-      <div class="bg-gradient-to-r from-indigo-900/50 to-cyan-900/50 rounded-3xl p-12 border border-violet-500/20">
+      <div class="bg-gradient-to-r from-indigo-900/50 to-cyan-900/50 rounded-3xl p-5 sm:p-10 border border-violet-500/20">
         <h2 class="text-3xl lg:text-4xl font-bold mb-10 text-center">🎮 Up and running in three steps</h2>
         <div class="grid md:grid-cols-3 gap-6">
           <div class="bg-gray-900/50 rounded-xl p-6 backdrop-blur-sm">
@@ -268,24 +219,26 @@
 
         <!-- Desktop server -->
         <div class="bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl p-8 border border-gray-700/50">
-          <h3 class="text-xl font-bold mb-4">💻 The PC server</h3>
+          <h3 class="text-xl font-bold mb-4">Desktop server</h3>
           <p class="text-sm text-gray-400 mb-4">Required on the computer you want to control.</p>
-          <div class="grid grid-cols-3 gap-3">
+          <div class="mb-4">
+            <a class="store-action w-full" href="/download/mac">Download for Apple silicon Mac</a>
+            <p class="mt-2 text-center text-sm text-gray-400">Direct download · macOS 12 or later</p>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
             <!-- One-click direct downloads from the PUBLIC releases repo (app source stays private). These latest/download URLs are version-stable — they always resolve to the newest release's asset. -->
             <a href="https://github.com/Xemb0/wxgamepad-server-releases/releases/latest/download/WxGamepad-Server-windows.exe" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors">
               <svg class="w-7 h-7 text-cyan-300" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5zm0 13L10.5 19.6v-7H3v5.9zM11.5 4.3 21 3v8.5h-9.5V4.3zm0 8.2H21V21l-9.5-1.3v-7.2z"/></svg>
               <span class="text-xs font-semibold">Windows</span>
             </a>
-            <a href="/download/mac" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors">
-              <svg class="w-7 h-7 text-gray-200" viewBox="0 0 24 24" fill="currentColor"><path d="M16.36 12.5c-.02-2.13 1.74-3.15 1.82-3.2-1-1.46-2.55-1.66-3.1-1.68-1.32-.13-2.58.78-3.25.78-.67 0-1.7-.76-2.8-.74-1.44.02-2.77.84-3.51 2.13-1.5 2.6-.38 6.44 1.07 8.55.71 1.03 1.56 2.19 2.67 2.15 1.07-.04 1.48-.69 2.77-.69 1.29 0 1.66.69 2.8.67 1.16-.02 1.89-1.05 2.6-2.09.82-1.2 1.16-2.36 1.18-2.42-.03-.01-2.26-.87-2.28-3.49zM14.2 5.9c.59-.71.99-1.7.88-2.69-.85.03-1.88.57-2.49 1.28-.55.63-1.03 1.64-.9 2.6.95.08 1.92-.48 2.51-1.19z"/></svg>
-              <span class="text-xs font-semibold">macOS (.dmg)</span>
-            </a>
+
             <a href="https://github.com/Xemb0/wxgamepad-server-releases/releases/latest/download/WxGamepad-Server-linux.zip" class="flex flex-col items-center gap-2 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 rounded-xl py-4 transition-colors">
               <svg class="w-7 h-7 text-yellow-200" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c-1.7 0-3 1.5-3 3.4 0 1 .1 2-.4 3-.6 1-1.7 1.7-2.2 3-.6 1.4-.2 2.6.3 3.8.2.5.1 1-.2 1.6-.5.9-.6 1.6-.2 2.1.5.6 1.5.4 2.3.1.5-.2.9-.2 1.4 0 1 .4 2 .8 3.1.5.7-.2 1-1 .9-1.8 0-.5.1-.9.5-1.4.7-.9 1.3-1.8 1-3.1-.2-1-1-1.9-1.4-3-.4-1-.3-2-.3-3C15 3.5 13.7 2 12 2z"/></svg>
               <span class="text-xs font-semibold">Linux</span>
             </a>
           </div>
-          <p class="text-sm text-gray-300 mt-2">🛠️ First time? Read the <a href="server-setup.html" class="text-cyan-400 hover:text-cyan-300 font-semibold underline">setup guide for Mac, Windows &amp; Linux</a> for installation and pairing.</p>
+
+          <p class="text-sm text-gray-300 mt-4">First time? Read the <a href="server-setup.html" class="text-cyan-400 hover:text-cyan-300 font-semibold underline">setup guide for Mac, Windows &amp; Linux</a> for installation and pairing.</p>
         </div>
       </div>
     </section>
@@ -295,17 +248,18 @@
       <div class="max-w-2xl mx-auto text-center">
         <div class="bg-gradient-to-br from-cyan-600/20 to-violet-600/20 border border-cyan-500/30 rounded-3xl p-8 backdrop-blur-sm">
           <div class="text-4xl mb-3">🍎</div>
-          <h2 class="text-3xl font-bold mb-2"><span class="gradient-text">iOS Beta</span> — get early access</h2>
-          <p class="text-gray-300 mb-6">Want WxGamepad on your iPhone before it's on the App Store? Drop your Apple ID and we'll send you a TestFlight invite.</p>
+          <h2 class="text-3xl font-bold mb-2">Join the iOS beta</h2>
+          <p class="text-gray-300 mb-6">Try upcoming iPhone features through TestFlight. Enter the email you use with your Apple Account to request an invite.</p>
+          <p class="mb-6"><a class="text-cyan-300 underline underline-offset-4" href="https://apps.apple.com/app/id6761344888">Get the current iPhone release on the App Store</a></p>
           <form id="beta-form" class="flex flex-col sm:flex-row gap-3 justify-center">
-            <input id="beta-apple-id" type="email" required placeholder="Your Apple ID (email)"
+            <input id="beta-apple-id" type="email" required aria-label="Apple Account email" autocomplete="email" placeholder="Apple Account email"
                    class="flex-1 bg-gray-900/70 border border-gray-700 rounded-full px-5 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500" />
             <button type="submit" id="beta-submit"
                     class="bg-gradient-to-r from-cyan-500 to-violet-600 hover:from-cyan-600 hover:to-violet-700 px-8 py-3 rounded-full font-bold text-white transform hover:scale-105 transition-all">
               Request invite
             </button>
           </form>
-          <p id="beta-msg" class="text-sm mt-4 min-h-[1.25rem]"></p>
+          <p id="beta-msg" role="status" class="text-sm mt-4 min-h-[1.25rem]"></p>
           <p class="text-xs text-gray-500 mt-2">We only use your Apple ID to send the TestFlight invite. No spam, ever.</p>
         </div>
       </div>
